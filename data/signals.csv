@@ -738,3 +738,5 @@ date,symbol,grade,action,score,close,structure
 2026-12-01,JAGSNPHARM,A,IGNORE,9,214.99,Neutral
 2026-12-01,IGIL,B,WATCH,51,470.95,Continuation
 2026-12-01,LUPIN,B,WATCH,46,2152.3,Base accumulation
+2026-12-02,ARFIN,A,WATCH,49,101.24,Continuation
+2026-12-02,KAPSTON,B,ACT,58,584.2,Continuation
