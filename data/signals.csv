@@ -751,3 +751,6 @@ date,symbol,grade,action,score,close,structure
 2026-12-04,BERGEPAINT,B,ACT,70,475.5,Base accumulation
 2026-12-04,NELCAST,B,ACT,60,160.73,Continuation
 2026-12-04,POWERMECH,B,ACT,58,2527.2,Neutral
+2026-12-07,UBL,A,IGNORE,17,1278.5,Neutral
+2026-12-07,MOIL,B,ACT,58,233.5,Neutral
+2026-12-07,SUKHJITS,B,LATE,52,190.48,Extended
