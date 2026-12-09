@@ -1,6 +1,6 @@
 <!doctype html><html><head><meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>F&O Strategy Board — 07 Dec 2026 (Monday)</title><style>
+<title>F&O Strategy Board — 08 Dec 2026 (Tuesday)</title><style>
 :root{--bg:#0f1420;--card:#182032;--txt:#e8ecf4;--mut:#8b96ad;--line:#26304a;
 --grn:#22c55e;--red:#ef4444;--amb:#f59e0b;--blu:#3b82f6}
 *{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--txt);
@@ -45,7 +45,7 @@ border:1px dashed var(--line);border-radius:10px}
 <div class="sub"><a class="lnk" href="index.html">← Equity Smart Money
 Screener</a></div>
 <h1>F&amp;O Strategy Board</h1>
-<div class="sub">Session: <b>07 Dec 2026 (Monday)</b> · IV history: NIFTY: 193 sessions · BANKNIFTY: 193 sessions</div>
+<div class="sub">Session: <b>08 Dec 2026 (Tuesday)</b> · IV history: NIFTY: 194 sessions · BANKNIFTY: 194 sessions</div>
 <div class="note"><b>Default state is STAND ASIDE.</b> A green light means
 every condition on the checklist passed together — high conviction through
 confluence, never certainty. No signal survives being oversized: risk a
@@ -56,90 +56,102 @@ isn't green. The trades you don't take are where this page earns its keep.
 border-radius:12px;padding:14px 16px;margin:14px 0">
 <div style="display:flex;justify-content:space-between;flex-wrap:wrap;gap:8px">
 <div><span class="sym" style="font-size:18px">NIFTY</span>
-<span class="sub"> · expiry 2026-12-08 (DTE 1)</span></div>
-<span class="act a-ign" style="font-size:13px">
-STAND ASIDE</span></div>
-<div class="sub" style="margin:6px 0 10px">Edge not present. No trade IS the trade today.</div>
-<div class="sub" style="margin:-4px 0 10px;color:#f59e0b">⚠ Blocking a green: IV rank 90 (sell needs ≥60, debit needs ≤30); IV/RV 0.83 (sell needs ≥1.1)</div>
+<span class="sub"> · expiry 2026-12-08 (DTE 0)</span></div>
+<span class="act a-act" style="font-size:13px">
+GREEN - EXPIRY PIN (half size)</span></div>
+<div class="sub" style="margin:6px 0 10px">Pin iron fly at max pain. Own-data calibration: at 0-2 DTE the straddle has contained the actual move ~90% of the time - near-expiry premium runs rich. Half size, defined risk.</div>
+
 <div class="kpis">
-<div class="kpi"><b>25,921</b><span>Spot (derived)</span></div>
-<div class="kpi"><b>±178 pts (±0.7%)</b><span>Expected move to expiry</span></div>
-<div class="kpi"><b>16.4%</b>
+<div class="kpi"><b>25,935</b><span>Spot (derived)</span></div>
+<div class="kpi"><b>±23 pts (±0.1%)</b><span>Expected move to expiry</span></div>
+<div class="kpi"><b>2.7%</b>
 <span>ATM IV</span></div>
-<div class="kpi"><b>90</b><span>IV rank</span></div>
-<div class="kpi"><b>19.7%</b><span>Realized vol 5D</span></div>
-<div class="kpi"><b>1.29</b>
+<div class="kpi"><b>0</b><span>IV rank</span></div>
+<div class="kpi"><b>12.2%</b><span>Realized vol 5D</span></div>
+<div class="kpi"><b>0.88</b>
 <span>PCR (OI)</span></div>
 <div class="kpi"><b>Up (vs 21D)</b><span>Trend</span></div>
-<div class="kpi"><b>25,800</b><span>Max pain</span></div>
+<div class="kpi"><b>25,950</b><span>Max pain</span></div>
 </div>
 <div style="display:flex;gap:24px;flex-wrap:wrap;margin:8px 0">
 <div><span class="sub">Put walls (support):</span>
-<b class="pos">25700 · 25000 · 25500</b></div>
+<b class="pos">25900 · 25950 · 25800</b></div>
 <div><span class="sub">Call walls (resistance):</span>
-<b class="neg">26000 · 26200 · 26500</b></div>
+<b class="neg">25950 · 26000 · 26050</b></div>
 <div><span class="sub">Fut OI chg:</span>
-<b>44,850</b></div>
+<b>203,190</b></div>
 </div>
-<div class="note"><b>⏱ Expiry radar (DTE 1):</b>
-spot is +0.47% from max pain 25,800
- · straddle -36.7% vs prev session.
+<div class="note"><b>⏱ Expiry radar (DTE 0):</b>
+spot is -0.06% from max pain 25,950
+ · straddle -94.7% vs prev session.
 Pin-risk territory - expiry trades only, defined risk, half size.</div>
-
+<div style="background:#0d2818;border:1px solid #1e5c38;
+border-radius:10px;padding:12px 14px;margin:10px 0">
+<div style="font-weight:800;color:#86efac;margin-bottom:4px">
+🎯 Strategy blueprint: Expiry pin iron fly (HALF SIZE - optional)</div>
+<div><b>Sell 25950 straddle / Buy 25800P + 26100C</b></div>
+<div class="sub" style="margin:4px 0">Est. net credit ≈ ₹22 per lot-unit ·
+Max risk ≈ ₹128 per lot-unit</div>
+<div class="sub">Pin thesis: spot stays near max pain 25,950 into expiry</div>
+<div class="sub" style="margin-top:6px;border-top:1px solid #1e5c38;
+padding-top:6px"><b>Management:</b> Expiry-day pin structure: HALF normal size. Take profit at 25-40% of credit. Exit immediately if spot moves beyond a wing or 1.5x the remaining straddle from max pain.</div>
+<div class="sub" style="margin-top:4px;font-style:italic">Prices are EOD
+closes - re-quote live before entry. Strikes and thesis are the signal;
+your fill and size are yours.</div></div>
 <details><summary class="sub" style="cursor:pointer">Verdict checklist
-</summary><div style="columns:2;margin-top:6px"><div><span class="pos">✓</span> <span class="sub">IV rank available</span></div><div><span class="pos">✓</span> <span class="sub">IV rank &gt;= 60 (rich premium)</span></div><div><span class="neg">✗</span> <span class="sub">IV &gt; realized vol x1.1 (seller edge)</span></div><div><span class="pos">✓</span> <span class="sub">Spot inside OI walls (range-bound)</span></div><div><span class="neg">✗</span> <span class="sub">DTE &gt;= 2 (not pin-risk day)</span></div><div><span class="neg">✗</span> <span class="sub">IV rank &lt;= 30 (cheap premium)</span></div><div><span class="pos">✓</span> <span class="sub">Trend established (vs 21D)</span></div><div><span class="pos">✓</span> <span class="sub">Futures OI supports trend</span></div><div><span class="neg">✗</span> <span class="sub">Expiry pin: spot within 0.3% of max pain (DTE&lt;=1)</span></div>
+</summary><div style="columns:2;margin-top:6px"><div><span class="pos">✓</span> <span class="sub">IV rank available</span></div><div><span class="neg">✗</span> <span class="sub">IV rank &gt;= 60 (rich premium)</span></div><div><span class="neg">✗</span> <span class="sub">IV &gt; realized vol x1.1 (seller edge)</span></div><div><span class="pos">✓</span> <span class="sub">Spot inside OI walls (range-bound)</span></div><div><span class="neg">✗</span> <span class="sub">DTE &gt;= 2 (not pin-risk day)</span></div><div><span class="pos">✓</span> <span class="sub">IV rank &lt;= 30 (cheap premium)</span></div><div><span class="pos">✓</span> <span class="sub">Trend established (vs 21D)</span></div><div><span class="pos">✓</span> <span class="sub">Futures OI supports trend</span></div><div><span class="pos">✓</span> <span class="sub">Expiry pin: spot within 0.3% of max pain (DTE&lt;=1)</span></div>
 </div></details>
 </div><div style="background:var(--card);border:1px solid var(--line);
 border-radius:12px;padding:14px 16px;margin:14px 0">
 <div style="display:flex;justify-content:space-between;flex-wrap:wrap;gap:8px">
 <div><span class="sym" style="font-size:18px">NIFTY</span>
-<span class="sub"> · expiry 2026-12-15 (DTE 8)</span></div>
+<span class="sub"> · expiry 2026-12-15 (DTE 7)</span></div>
 <span class="act a-ign" style="font-size:13px">
 STAND ASIDE</span></div>
 <div class="sub" style="margin:6px 0 10px">Edge not present. No trade IS the trade today.</div>
-<div class="sub" style="margin:-4px 0 10px;color:#f59e0b">⚠ Blocking a green: IV rank 57 (sell needs ≥60, debit needs ≤30); IV/RV 0.71 (sell needs ≥1.1)</div>
+<div class="sub" style="margin:-4px 0 10px;color:#f59e0b">⚠ Blocking a green: IV rank 53 (sell needs ≥60, debit needs ≤30); IV/RV 1.14 (sell needs ≥1.1); spot outside OI walls</div>
 <div class="kpis">
-<div class="kpi"><b>25,921</b><span>Spot (derived)</span></div>
-<div class="kpi"><b>±432 pts (±1.7%)</b><span>Expected move to expiry</span></div>
-<div class="kpi"><b>14.1%</b>
+<div class="kpi"><b>25,935</b><span>Spot (derived)</span></div>
+<div class="kpi"><b>±399 pts (±1.5%)</b><span>Expected move to expiry</span></div>
+<div class="kpi"><b>13.9%</b>
 <span>ATM IV</span></div>
-<div class="kpi"><b>57</b><span>IV rank</span></div>
-<div class="kpi"><b>19.7%</b><span>Realized vol 5D</span></div>
-<div class="kpi"><b>0.93</b>
+<div class="kpi"><b>53</b><span>IV rank</span></div>
+<div class="kpi"><b>12.2%</b><span>Realized vol 5D</span></div>
+<div class="kpi"><b>0.9</b>
 <span>PCR (OI)</span></div>
 <div class="kpi"><b>Up (vs 21D)</b><span>Trend</span></div>
-<div class="kpi"><b>25,800</b><span>Max pain</span></div>
+<div class="kpi"><b>26,000</b><span>Max pain</span></div>
 </div>
 <div style="display:flex;gap:24px;flex-wrap:wrap;margin:8px 0">
 <div><span class="sub">Put walls (support):</span>
-<b class="pos">25000 · 24000 · 25800</b></div>
+<b class="pos">26000 · 25500 · 25000</b></div>
 <div><span class="sub">Call walls (resistance):</span>
-<b class="neg">27500 · 26500 · 27000</b></div>
+<b class="neg">27000 · 27500 · 26500</b></div>
 <div><span class="sub">Fut OI chg:</span>
-<b>44,850</b></div>
+<b>203,190</b></div>
 </div>
 
 
 <details><summary class="sub" style="cursor:pointer">Verdict checklist
-</summary><div style="columns:2;margin-top:6px"><div><span class="pos">✓</span> <span class="sub">IV rank available</span></div><div><span class="neg">✗</span> <span class="sub">IV rank &gt;= 60 (rich premium)</span></div><div><span class="neg">✗</span> <span class="sub">IV &gt; realized vol x1.1 (seller edge)</span></div><div><span class="pos">✓</span> <span class="sub">Spot inside OI walls (range-bound)</span></div><div><span class="pos">✓</span> <span class="sub">DTE &gt;= 2 (not pin-risk day)</span></div><div><span class="neg">✗</span> <span class="sub">IV rank &lt;= 30 (cheap premium)</span></div><div><span class="pos">✓</span> <span class="sub">Trend established (vs 21D)</span></div><div><span class="pos">✓</span> <span class="sub">Futures OI supports trend</span></div><div><span class="neg">✗</span> <span class="sub">Expiry pin: spot within 0.3% of max pain (DTE&lt;=1)</span></div>
+</summary><div style="columns:2;margin-top:6px"><div><span class="pos">✓</span> <span class="sub">IV rank available</span></div><div><span class="neg">✗</span> <span class="sub">IV rank &gt;= 60 (rich premium)</span></div><div><span class="pos">✓</span> <span class="sub">IV &gt; realized vol x1.1 (seller edge)</span></div><div><span class="neg">✗</span> <span class="sub">Spot inside OI walls (range-bound)</span></div><div><span class="pos">✓</span> <span class="sub">DTE &gt;= 2 (not pin-risk day)</span></div><div><span class="neg">✗</span> <span class="sub">IV rank &lt;= 30 (cheap premium)</span></div><div><span class="pos">✓</span> <span class="sub">Trend established (vs 21D)</span></div><div><span class="pos">✓</span> <span class="sub">Futures OI supports trend</span></div><div><span class="neg">✗</span> <span class="sub">Expiry pin: spot within 0.3% of max pain (DTE&lt;=1)</span></div>
 </div></details>
 </div><div style="background:var(--card);border:1px solid var(--line);
 border-radius:12px;padding:14px 16px;margin:14px 0">
 <div style="display:flex;justify-content:space-between;flex-wrap:wrap;gap:8px">
 <div><span class="sym" style="font-size:18px">BANKNIFTY</span>
-<span class="sub"> · expiry 2026-12-29 (DTE 22)</span></div>
+<span class="sub"> · expiry 2026-12-29 (DTE 21)</span></div>
 <span class="act a-ign" style="font-size:13px">
 STAND ASIDE</span></div>
 <div class="sub" style="margin:6px 0 10px">Edge not present. No trade IS the trade today.</div>
-<div class="sub" style="margin:-4px 0 10px;color:#f59e0b">⚠ Blocking a green: IV rank 80 (sell needs ≥60, debit needs ≤30); IV/RV 0.64 (sell needs ≥1.1); futures OI not backing the trend; spot outside OI walls</div>
+<div class="sub" style="margin:-4px 0 10px;color:#f59e0b">⚠ Blocking a green: IV rank 87 (sell needs ≥60, debit needs ≤30); IV/RV 1.11 (sell needs ≥1.1); futures OI not backing the trend; spot outside OI walls</div>
 <div class="kpis">
-<div class="kpi"><b>64,266</b><span>Spot (derived)</span></div>
-<div class="kpi"><b>±2,097 pts (±3.3%)</b><span>Expected move to expiry</span></div>
-<div class="kpi"><b>16.6%</b>
+<div class="kpi"><b>64,156</b><span>Spot (derived)</span></div>
+<div class="kpi"><b>±2,058 pts (±3.2%)</b><span>Expected move to expiry</span></div>
+<div class="kpi"><b>16.7%</b>
 <span>ATM IV</span></div>
-<div class="kpi"><b>80</b><span>IV rank</span></div>
-<div class="kpi"><b>25.8%</b><span>Realized vol 5D</span></div>
-<div class="kpi"><b>0.93</b>
+<div class="kpi"><b>87</b><span>IV rank</span></div>
+<div class="kpi"><b>15.1%</b><span>Realized vol 5D</span></div>
+<div class="kpi"><b>0.91</b>
 <span>PCR (OI)</span></div>
 <div class="kpi"><b>Up (vs 21D)</b><span>Trend</span></div>
 <div class="kpi"><b>64,000</b><span>Max pain</span></div>
@@ -150,52 +162,64 @@ STAND ASIDE</span></div>
 <div><span class="sub">Call walls (resistance):</span>
 <b class="neg">66000 · 65000 · 70000</b></div>
 <div><span class="sub">Fut OI chg:</span>
-<b>-3,210</b></div>
+<b>-78,510</b></div>
 </div>
 
 
 <details><summary class="sub" style="cursor:pointer">Verdict checklist
-</summary><div style="columns:2;margin-top:6px"><div><span class="pos">✓</span> <span class="sub">IV rank available</span></div><div><span class="pos">✓</span> <span class="sub">IV rank &gt;= 60 (rich premium)</span></div><div><span class="neg">✗</span> <span class="sub">IV &gt; realized vol x1.1 (seller edge)</span></div><div><span class="neg">✗</span> <span class="sub">Spot inside OI walls (range-bound)</span></div><div><span class="pos">✓</span> <span class="sub">DTE &gt;= 2 (not pin-risk day)</span></div><div><span class="neg">✗</span> <span class="sub">IV rank &lt;= 30 (cheap premium)</span></div><div><span class="pos">✓</span> <span class="sub">Trend established (vs 21D)</span></div><div><span class="neg">✗</span> <span class="sub">Futures OI supports trend</span></div><div><span class="neg">✗</span> <span class="sub">Expiry pin: spot within 0.3% of max pain (DTE&lt;=1)</span></div>
+</summary><div style="columns:2;margin-top:6px"><div><span class="pos">✓</span> <span class="sub">IV rank available</span></div><div><span class="pos">✓</span> <span class="sub">IV rank &gt;= 60 (rich premium)</span></div><div><span class="pos">✓</span> <span class="sub">IV &gt; realized vol x1.1 (seller edge)</span></div><div><span class="neg">✗</span> <span class="sub">Spot inside OI walls (range-bound)</span></div><div><span class="pos">✓</span> <span class="sub">DTE &gt;= 2 (not pin-risk day)</span></div><div><span class="neg">✗</span> <span class="sub">IV rank &lt;= 30 (cheap premium)</span></div><div><span class="pos">✓</span> <span class="sub">Trend established (vs 21D)</span></div><div><span class="neg">✗</span> <span class="sub">Futures OI supports trend</span></div><div><span class="neg">✗</span> <span class="sub">Expiry pin: spot within 0.3% of max pain (DTE&lt;=1)</span></div>
 </div></details>
 </div><div style="background:var(--card);border:1px solid var(--line);
 border-radius:12px;padding:14px 16px;margin:14px 0">
 <div style="display:flex;justify-content:space-between;flex-wrap:wrap;gap:8px">
 <div><span class="sym" style="font-size:18px">BANKNIFTY</span>
-<span class="sub"> · expiry 2027-01-25 (DTE 49)</span></div>
-<span class="act a-ign" style="font-size:13px">
-STAND ASIDE</span></div>
-<div class="sub" style="margin:6px 0 10px">Edge not present. No trade IS the trade today.</div>
-<div class="sub" style="margin:-4px 0 10px;color:#f59e0b">⚠ Blocking a green: IV rank 67 (sell needs ≥60, debit needs ≤30); IV/RV 0.62 (sell needs ≥1.1); futures OI not backing the trend</div>
+<span class="sub"> · expiry 2027-01-25 (DTE 48)</span></div>
+<span class="act a-act" style="font-size:13px">
+GREEN - SELL PREMIUM</span></div>
+<div class="sub" style="margin:6px 0 10px">Iron condor / iron fly; short strikes beyond +/- expected move</div>
+
 <div class="kpis">
-<div class="kpi"><b>64,266</b><span>Spot (derived)</span></div>
-<div class="kpi"><b>±3,049 pts (±4.7%)</b><span>Expected move to expiry</span></div>
-<div class="kpi"><b>16.1%</b>
+<div class="kpi"><b>64,156</b><span>Spot (derived)</span></div>
+<div class="kpi"><b>±3,139 pts (±4.9%)</b><span>Expected move to expiry</span></div>
+<div class="kpi"><b>16.8%</b>
 <span>ATM IV</span></div>
-<div class="kpi"><b>67</b><span>IV rank</span></div>
-<div class="kpi"><b>25.8%</b><span>Realized vol 5D</span></div>
-<div class="kpi"><b>1.36</b>
+<div class="kpi"><b>88</b><span>IV rank</span></div>
+<div class="kpi"><b>15.1%</b><span>Realized vol 5D</span></div>
+<div class="kpi"><b>1.14</b>
 <span>PCR (OI)</span></div>
 <div class="kpi"><b>Up (vs 21D)</b><span>Trend</span></div>
-<div class="kpi"><b>64,000</b><span>Max pain</span></div>
+<div class="kpi"><b>63,700</b><span>Max pain</span></div>
 </div>
 <div style="display:flex;gap:24px;flex-wrap:wrap;margin:8px 0">
 <div><span class="sub">Put walls (support):</span>
 <b class="pos">60000 · 64000 · 63000</b></div>
 <div><span class="sub">Call walls (resistance):</span>
-<b class="neg">65000 · 66000 · 70000</b></div>
+<b class="neg">67000 · 65000 · 70000</b></div>
 <div><span class="sub">Fut OI chg:</span>
-<b>-3,210</b></div>
+<b>-78,510</b></div>
 </div>
 
-
+<div style="background:#0d2818;border:1px solid #1e5c38;
+border-radius:10px;padding:12px 14px;margin:10px 0">
+<div style="font-weight:800;color:#86efac;margin-bottom:4px">
+🎯 Strategy blueprint: Iron condor (short strikes beyond expected move)</div>
+<div><b>Sell 61000P / Buy 60700P · Sell 67300C / Buy 67600C</b></div>
+<div class="sub" style="margin:4px 0">Est. net credit ≈ ₹88 per lot-unit (EOD closes) ·
+Max risk ≈ ₹212 per lot-unit</div>
+<div class="sub">Profit zone 60,912 – 67,388 (walls: 60000 / 67000)</div>
+<div class="sub" style="margin-top:6px;border-top:1px solid #1e5c38;
+padding-top:6px"><b>Management:</b> Enter next session (re-quote live; EOD closes shift). Take profit at 50% of credit received. Hard exit if loss reaches 1x credit, or spot CLOSES beyond a short strike. Exit by 1 DTE regardless - never hold condors into expiry.</div>
+<div class="sub" style="margin-top:4px;font-style:italic">Prices are EOD
+closes - re-quote live before entry. Strikes and thesis are the signal;
+your fill and size are yours.</div></div>
 <details><summary class="sub" style="cursor:pointer">Verdict checklist
-</summary><div style="columns:2;margin-top:6px"><div><span class="pos">✓</span> <span class="sub">IV rank available</span></div><div><span class="pos">✓</span> <span class="sub">IV rank &gt;= 60 (rich premium)</span></div><div><span class="neg">✗</span> <span class="sub">IV &gt; realized vol x1.1 (seller edge)</span></div><div><span class="pos">✓</span> <span class="sub">Spot inside OI walls (range-bound)</span></div><div><span class="pos">✓</span> <span class="sub">DTE &gt;= 2 (not pin-risk day)</span></div><div><span class="neg">✗</span> <span class="sub">IV rank &lt;= 30 (cheap premium)</span></div><div><span class="pos">✓</span> <span class="sub">Trend established (vs 21D)</span></div><div><span class="neg">✗</span> <span class="sub">Futures OI supports trend</span></div><div><span class="neg">✗</span> <span class="sub">Expiry pin: spot within 0.3% of max pain (DTE&lt;=1)</span></div>
+</summary><div style="columns:2;margin-top:6px"><div><span class="pos">✓</span> <span class="sub">IV rank available</span></div><div><span class="pos">✓</span> <span class="sub">IV rank &gt;= 60 (rich premium)</span></div><div><span class="pos">✓</span> <span class="sub">IV &gt; realized vol x1.1 (seller edge)</span></div><div><span class="pos">✓</span> <span class="sub">Spot inside OI walls (range-bound)</span></div><div><span class="pos">✓</span> <span class="sub">DTE &gt;= 2 (not pin-risk day)</span></div><div><span class="neg">✗</span> <span class="sub">IV rank &lt;= 30 (cheap premium)</span></div><div><span class="pos">✓</span> <span class="sub">Trend established (vs 21D)</span></div><div><span class="neg">✗</span> <span class="sub">Futures OI supports trend</span></div><div><span class="neg">✗</span> <span class="sub">Expiry pin: spot within 0.3% of max pain (DTE&lt;=1)</span></div>
 </div></details>
 </div>
 <h2>Verdict scorecard — how past calls resolved</h2>
 <div class="scrollx"><table><thead><tr><th>Category</th>
 <th>Resolved</th><th>Win rate</th><th>Avg |move| vs EM</th></tr></thead>
-<tbody><tr><td>AMBER calendar/partial</td><td>28</td><td class="pos">57%</td><td>0.87x</td></tr><tr><td>All days: EM calibration</td><td>174</td><td class="">37%</td><td>1.55x</td></tr><tr><td>GREEN debit-directional</td><td>44</td><td class="">30%</td><td>1.24x</td></tr><tr><td>GREEN premium-selling / pin</td><td>45</td><td class="">53%</td><td>1.44x</td></tr></tbody></table></div>
+<tbody><tr><td>AMBER calendar/partial</td><td>28</td><td class="pos">57%</td><td>0.87x</td></tr><tr><td>All days: EM calibration</td><td>183</td><td class="">40%</td><td>1.49x</td></tr><tr><td>GREEN debit-directional</td><td>44</td><td class="">30%</td><td>1.24x</td></tr><tr><td>GREEN premium-selling / pin</td><td>45</td><td class="">53%</td><td>1.44x</td></tr></tbody></table></div>
 <div class="sub" style="margin-top:6px">Win = move contained inside the
 straddle (selling/pin) or direction correct (debit). Move vs EM below 1.0
 = premium ran rich; above 1.0 = market out-moved the pricing.</div>
@@ -208,13 +232,13 @@ instead of cash. Grade C liquidity = slippage eats the edge.</div>
 <th>Fut OI chg</th><th>Opt value</th><th>Liq</th><th>Suggested structure</th>
 <th>Cost / reward (EOD)</th><th>Invalidation</th></tr>
 </thead><tbody><tr><td class="sym">TECHM</td>
-<td data-v="-2.0"
+<td data-v="-7.3"
 class="neg">
--2.0%</td>
-<td data-v="6671.2">₹6,671 cr</td>
+-7.3%</td>
+<td data-v="6879.5">₹6,880 cr</td>
 <td class="pos"><b>A</b></td>
-<td>Bull call spread 960C/1040C (2026-12-29)</td>
-<td class="sub">debit ≈ ₹23.9/share · max reward ≈ ₹56.1</td>
+<td>Bull call spread 960C/1030C (2026-12-29)</td>
+<td class="sub">debit ≈ ₹19.4/share · max reward ≈ ₹50.6</td>
 <td class="sub">close below 21 DMA = thesis off</td>
 </tr></tbody></table></div>
 <div class="sub" style="margin-top:22px">EOD analysis from the NSE F&amp;O
