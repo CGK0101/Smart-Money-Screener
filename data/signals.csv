@@ -792,3 +792,7 @@ date,symbol,grade,action,score,close,structure
 2026-12-15,HNDFDS,B,ACT,62,572.75,Continuation
 2026-12-15,IRISDOREME,B,ACT,56,57.09,Neutral
 2026-12-15,HINDPETRO,B,IGNORE,21,394.45,Neutral
+2026-12-16,CRISIL,A,WATCH,70,3886.0,Base accumulation
+2026-12-16,THELEELA,A,WATCH,37,768.75,Continuation
+2026-12-16,SUNPHARMA,B,WATCH,44,2084.3,Continuation
+2026-12-16,YATRA,B,IGNORE,31,102.27,Base accumulation
